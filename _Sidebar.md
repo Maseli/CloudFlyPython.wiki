@@ -1,5 +1,7 @@
 ## 字符串相关知识
 * [字符串的声明与打印](https://github.com/Maseli/FlyPython/wiki/字符串的声明与打印)
+* [中文字符](https://github.com/Maseli/FlyPython/wiki/中文字符)
+* [格式化字符串](https://github.com/Maseli/FlyPython/wiki/格式化字符串)
 
 ## 逻辑运算
 * [布尔值](https://github.com/Maseli/FlyPython/wiki/布尔值)
