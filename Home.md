@@ -1,1 +1,1 @@
-Welcome to the FlyPython wiki!
+欢迎学习Python！n_n
